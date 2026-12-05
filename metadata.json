@@ -1,0 +1,6 @@
+{
+  "name": "InstaAudit & Planner",
+  "description": "Data-driven Instagram Professional account auditor and AI content calendar planner powered by Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
